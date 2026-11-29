@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>NLOA | The National Lorry Owners Association</title>
+<style>
+:root{--gold:#d7ad50;--gold2:#f4d98b;--black:#090909;--panel:#171717;--muted:#c9c1ad}
+*{box-sizing:border-box}body{margin:0;background:var(--black);color:#f7f2e7;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+header{background:linear-gradient(135deg,#050505,#252015);border-bottom:1px solid #6c5528;padding:18px 16px;text-align:center}
+.brand{font-size:clamp(22px,5vw,36px);font-weight:800;letter-spacing:1px;color:var(--gold2);margin:5px 0}
+.tag{color:#eee;font-size:14px;letter-spacing:2px}
+nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:12px;background:#101010;position:sticky;top:0;z-index:5;border-bottom:1px solid #3d321c}
+button,.btn{border:1px solid var(--gold);background:var(--gold);color:#111;padding:10px 16px;border-radius:7px;font-weight:700;cursor:pointer;text-decoration:none}
+nav a{color:var(--gold2);text-decoration:none;padding:7px 10px;font-size:14px}
+.wrap{max-width:980px;margin:auto;padding:22px 16px}
+.hero{padding:46px 20px;text-align:center;background:radial-gradient(ellipse at top,#3b2d13 0,#111 55%,#090909 100%);border-bottom:1px solid #4b3a1a}
+.hero h1{font-size:clamp(26px,6vw,44px);color:var(--gold2);line-height:1.2}
+.hero p{max-width:700px;margin:15px auto;color:#e7dfcd}
+h2{color:var(--gold2);border-bottom:1px solid #59451e;padding-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.card{background:var(--panel);border:1px solid #59451e;border-radius:12px;padding:18px;margin:12px 0}
+.person{color:var(--gold2);font-weight:bold}
+.small{color:var(--muted);font-size:14px}
+form{display:grid;gap:10px}label{font-size:14px;color:var(--gold2)}
+input,select{width:100%;padding:12px;border-radius:7px;border:1px solid #66542e;background:#090909;color:#fff;font-size:16px}
+footer{text-align:center;padding:24px 15px;background:#111;border-top:1px solid #59451e;color:var(--muted)}
+.lang-te{display:none}body.te .lang-en{display:none}body.te .lang-te{display:inline}body.te .lang-te.block{display:block}
+.notice{font-size:13px;color:#d9cba9}
+</style>
+</head>
+<body>
+<header>
+  <div class="tag">NLOA • HELPING COMMUNITY</div>
+  <div class="brand">THE NATIONAL LORRY OWNERS ASSOCIATION</div>
+  <div class="tag">UNITY • SERVICE • SUPPORT</div>
+</header>
+<nav>
+  <a href="#about"><span class="lang-en">About</span><span class="lang-te">మా గురించి</span></a>
+  <a href="#team"><span class="lang-en">Committee</span><span class="lang-te">కమిటీ</span></a>
+  <a href="#request"><span class="lang-en">ID / Sticker Request</span><span class="lang-te">ఐడి / స్టిక్కర్</span></a>
+  <button type="button" onclick="toggleLang()" id="langBtn">తెలుగు</button>
+</nav>
+<section class="hero">
+  <h1><span class="lang-en">THE NATIONAL LORRY OWNERS ASSOCIATION</span><span class="lang-te">ది నేషనల్ లారీ ఓనర్స్ అసోసియేషన్</span></h1>
+  <p><span class="lang-en">Helping Community — Working together for the welfare, unity and support of lorry owners and the transport community.</span><span class="lang-te">హెల్పింగ్ కమ్యూనిటీ — లారీ యజమానులు మరియు రవాణా రంగ సమాజ సంక్షేమం, ఐక్యత, సహాయం కోసం కలిసి పనిచేద్దాం.</span></p>
+  <a class="btn" href="#request"><span class="lang-en">Request Your ID Card</span><span class="lang-te">ఐడి కార్డ్ కోసం అభ్యర్థించండి</span></a>
+</section>
+<main class="wrap">
+<section id="about">
+<h2><span class="lang-en">About NLOA</span><span class="lang-te">NLOA గురించి</span></h2>
+<div class="card">
+<p><span class="lang-en">The National Lorry Owners Association (NLOA) — Helping Community is an association working to support lorry owners and the transport community.</span><span class="lang-te">ది నేషనల్ లారీ ఓనర్స్ అసోసియేషన్ (NLOA) — హెల్పింగ్ కమ్యూనిటీ లారీ యజమానులు మరియు రవాణా రంగానికి చెందిన వారి సహాయ సహకారాల కోసం పనిచేస్తున్న సంఘం.</span></p>
+</div>
+</section>
+<section id="team">
+<h2><span class="lang-en">Office Bearers</span><span class="lang-te">కార్యవర్గ సభ్యులు</span></h2>
+<div class="grid">
+<div class="card"><div class="person">Yaqoob Ahmed</div><div>Founder & President</div><div class="small">9550798807 · 9490985807</div></div>
+<div class="card"><div class="person">Meena Ravi Kumar</div><div>General Secretary</div><div class="small">9533456889 · 9533921366</div></div>
+<div class="card"><div class="person">G. Suri Babu</div><div>Treasurer</div><div class="small">7995861099</div></div>
+</div>
+</section>
+<section id="request">
+<h2><span class="lang-en">Member ID Card Request</span><span class="lang-te">సభ్యత్వ ఐడి కార్డ్ అభ్యర్థన</span></h2>
+<div class="card">
+<form id="idForm">
+<label><span class="lang-en">Full Name</span><span class="lang-te">పూర్తి పేరు</span><input name="name" required placeholder="Enter your name"></label>
+<label><span class="lang-en">Mobile Number</span><span class="lang-te">మొబైల్ నంబర్</span><input name="mobile" required inputmode="tel" placeholder="Your mobile number"></label>
+<label><span class="lang-en">Vehicle Number</span><span class="lang-te">వాహనం నంబర్</span><input name="vehicle" placeholder="AP.. / TS.."></label>
+<label><span class="lang-en">Location / District</span><span class="lang-te">ప్రాంతం / జిల్లా</span><input name="location" placeholder="Your location"></label>
+<button type="submit"><span class="lang-en">Send ID Card Request on WhatsApp</span><span class="lang-te">వాట్సాప్ ద్వారా ఐడి రిక్వెస్ట్ పంపండి</span></button>
+</form>
+<p class="notice"><span class="lang-en">WhatsApp will open with your request. Please press Send in WhatsApp to deliver it to the NLOA admin.</span><span class="lang-te">మీ రిక్వెస్ట్ వివరాలతో వాట్సాప్ తెరుచుకుంటుంది. అడ్మిన్‌కు పంపడానికి వాట్సాప్‌లో Send నొక్కండి.</span></p>
+</div>
+<h2><span class="lang-en">Vehicle Sticker Request</span><span class="lang-te">వాహన స్టిక్కర్ అభ్యర్థన</span></h2>
+<div class="card">
+<form id="stickerForm">
+<label><span class="lang-en">Name</span><span class="lang-te">పేరు</span><input name="name" required placeholder="Enter your name"></label>
+<label><span class="lang-en">Mobile Number</span><span class="lang-te">మొబైల్ నంబర్</span><input name="mobile" required inputmode="tel" placeholder="Your mobile number"></label>
+<label><span class="lang-en">Vehicle Number</span><span class="lang-te">వాహనం నంబర్</span><input name="vehicle" required placeholder="Vehicle registration number"></label>
+<button type="submit"><span class="lang-en">Send Sticker Request on WhatsApp</span><span class="lang-te">వాట్సాప్ ద్వారా స్టిక్కర్ రిక్వెస్ట్ పంపండి</span></button>
+</form>
+</div>
+</section>
+<section id="contact">
+<h2><span class="lang-en">Contact Us</span><span class="lang-te">సంప్రదించండి</span></h2>
+<div class="card">
+<p><b>WhatsApp / President:</b> <a style="color:#f4d98b" href="https://wa.me/919550798807">+91 95507 98807</a></p>
+<p><b>Email:</b> <a style="color:#f4d98b" href="mailto:nloa8807@gmail.com">nloa8807@gmail.com</a></p>
+<p><b>Head Office:</b> Plot no-61, Shop no-1, 2nd cross, 2nd Road, Opposite Sai Hotel, Vijayawada - 520007, Andhra Pradesh, India.</p>
+</div>
+</section>
+</main>
+<footer>© NLOA — THE NATIONAL LORRY OWNERS ASSOCIATION (HELPING COMMUNITY)</footer>
+<script>
+function toggleLang(){document.body.classList.toggle('te');document.getElementById('langBtn').textContent=document.body.classList.contains('te')?'English':'తెలుగు';}
+function sendWhatsApp(form,kind){
+ const d=new FormData(form);
+ const fields=[...d.entries()].map(([k,v])=>k.toUpperCase()+': '+v).join('\n');
+ const tel='919550798807';
+ const msg='NLOA '+kind+' REQUEST\n'+fields+'\n\nPlease guide me regarding the request.';
+ window.open('https://wa.me/'+tel+'?text='+encodeURIComponent(msg),'_blank');
+}
+document.getElementById('idForm').addEventListener('submit',e=>{e.preventDefault();sendWhatsApp(e.currentTarget,'ID CARD');});
+document.getElementById('stickerForm').addEventListener('submit',e=>{e.preventDefault();sendWhatsApp(e.currentTarget,'VEHICLE STICKER');});
+</script>
+</body></html>
