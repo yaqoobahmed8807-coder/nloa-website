@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>NLOA | Helping Community</title>
+<style>
+:root{--gold:#e8c45f;--gold2:#b98a28;--bg:#080808;--panel:#171717;--muted:#c9c0a8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f8f2df;font-family:Arial,"Noto Sans Telugu",sans-serif;line-height:1.55}
+header{padding:24px 16px;text-align:center;background:linear-gradient(135deg,#080808,#252015);border-bottom:2px solid var(--gold)}
+.logo{width:94px;height:94px;margin:auto;border:4px double var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:25px;box-shadow:0 0 18px #b98a2866}
+h1{color:var(--gold);font-size:clamp(22px,5vw,34px);margin:12px 0 2px}header p{margin:4px;color:#eee0b8}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px;background:#111;position:sticky;top:0;z-index:5}
+button,.btn{border:1px solid var(--gold);background:#211b0e;color:var(--gold);padding:10px 14px;border-radius:8px;font-weight:bold;cursor:pointer;text-decoration:none}
+button:hover,.btn:hover{background:#3b2d12}
+main{max-width:920px;margin:auto;padding:16px}
+section,.panel{background:var(--panel);border:1px solid #8c6a2d;border-radius:14px;padding:18px;margin:16px 0}
+h2{color:var(--gold);margin-top:0;font-size:22px}h3{color:#e8d49b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+label{display:block;color:#e7d9b5;font-weight:bold;margin:8px 0 4px}
+input,select,textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #76613b;background:#0d0d0d;color:white;font:inherit}
+textarea{min-height:100px;resize:vertical}
+.small{color:var(--muted);font-size:13px}.gold{color:var(--gold)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.rules li{margin:9px 0}.card{max-width:390px;margin:14px auto;padding:18px;border:3px double var(--gold);border-radius:14px;background:linear-gradient(145deg,#292317,#090909);text-align:center}
+.card h3{margin:4px;color:var(--gold)}.card .id{font-size:20px;color:#fff;font-weight:bold;letter-spacing:1px}
+.card .line{border-top:1px solid var(--gold);margin:10px 0}.status{display:inline-block;padding:4px 10px;border:1px solid var(--gold);border-radius:20px;color:var(--gold);font-size:12px}
+footer{text-align:center;color:#c6b98e;padding:25px;border-top:1px solid #65502a}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">NLOA<br><span style="font-size:12px">★ ★ ★</span></div>
+  <h1>The National Lorry Owners Association</h1>
+  <p><b>(NLOA) – Helping Community</b></p>
+  <p>హక్కుల కోసం ఐక్యంగా ఉండండి | Unite for Your Rights</p>
+</header>
+<nav>
+  <button onclick="setLang('te')">తెలుగు</button>
+  <button onclick="setLang('en')">English</button>
+  <a class="btn" href="#membership">Membership</a>
+  <a class="btn" href="#support">Help & Support</a>
+  <a class="btn" href="#vehicle">Vehicle Services</a>
+</nav>
+<main>
+<section>
+ <h2 data-te="NLOA కు స్వాగతం" data-en="Welcome to NLOA">NLOA కు స్వాగతం</h2>
+ <p data-te="లారీ యజమానులు, ఓనర్ కమ్ డ్రైవర్లు, డ్రైవర్లు మరియు రవాణా రంగానికి సంబంధించిన ప్రతి ఒక్కరికీ సహకారం అందించడమే మా లక్ష్యం."
+ data-en="Our mission is to support lorry owners, owner-cum-drivers, drivers and everyone connected with the transport sector.">లారీ యజమానులు, ఓనర్ కమ్ డ్రైవర్లు, డ్రైవర్లు మరియు రవాణా రంగానికి సంబంధించిన ప్రతి ఒక్కరికీ సహకారం అందించడమే మా లక్ష్యం.</p>
+</section>
+
+<section id="membership">
+<h2 data-te="సభ్యత్వ దరఖాస్తు (Membership)" data-en="Membership Application">సభ్యత్వ దరఖాస్తు (Membership)</h2>
+<p class="small" data-te="దరఖాస్తు పంపిన తర్వాత మీ ID కార్డ్ అడ్మిన్ ఆమోదం పొందిన తరువాతే చెల్లుబాటు అవుతుంది."
+data-en="Your ID card becomes valid only after approval by the administrator.">దరఖాస్తు పంపిన తర్వాత మీ ID కార్డ్ అడ్మిన్ ఆమోదం పొందిన తరువాతే చెల్లుబాటు అవుతుంది.</p>
+<form id="memberForm">
+<div class="grid">
+<div><label data-te="మీరు ఎవరు?" data-en="Your role">మీరు ఎవరు?</label>
+<select id="role" required>
+<option value="">ఎంచుకోండి / Select</option>
+<option>లారీ ఓనర్ / Lorry Owner</option><option>ఓనర్ కమ్ డ్రైవర్ / Owner-cum-Driver</option><option>ట్రాన్స్‌పోర్ట్ ఏజెంట్ / Transport Agent</option><option>బుకింగ్ ఏజెంట్ / Booking Agent</option><option>డ్రైవర్ / Driver</option>
+</select></div>
+<div><label data-te="పూర్తి పేరు" data-en="Full name">పూర్తి పేరు</label><input id="name" required placeholder="Owner name"></div>
+<div><label data-te="మొబైల్ నంబర్" data-en="Mobile number">మొబైల్ నంబర్</label><input id="phone" required type="tel" pattern="[0-9+ ]{10,15}" placeholder="Mobile number"></div>
+<div><label data-te="వాహన నంబర్" data-en="Vehicle number">వాహన నంబర్</label><input id="vehicleNo" placeholder="AP XX XX XXXX"></div>
+<div><label data-te="ఎన్ని వాహనాలు ఉన్నాయి?" data-en="Number of vehicles">ఎన్ని వాహనాలు ఉన్నాయి?</label><input id="vehicleCount" type="number" min="0" value="1"></div>
+<div><label>City / నగరం</label><input id="city" required></div>
+<div><label>District / జిల్లా</label><input id="district" required></div>
+<div><label>State / రాష్ట్రం</label><input id="state" required></div>
+</div>
+<div class="actions"><button type="submit" data-te="ID కార్డ్ తయారు చేయండి" data-en="Generate ID Card">ID కార్డ్ తయారు చేయండి</button></div>
+</form>
+<div id="idArea" class="hidden">
+ <div class="card" id="idCard">
+  <div class="gold">THE NATIONAL LORRY OWNERS ASSOCIATION</div>
+  <h3>NLOA – MEMBER ID</h3><div class="line"></div>
+  <div class="id" id="cardId"></div><p id="cardName"></p>
+  <p id="cardRole"></p><p id="cardVehicle"></p><p id="cardPlace"></p>
+  <div class="status">PENDING ADMIN APPROVAL</div>
+  <p class="small">Approval Authority: Yaqoob Ahmed</p>
+  <div class="line"></div><b class="gold">Helping Community</b>
+ </div>
+ <p class="small" style="text-align:center">ఇది తాత్కాలిక ప్రివ్యూ మాత్రమే. అడ్మిన్ ఆమోదం తర్వాతే అధికారిక ID కార్డ్.</p>
+ <div class="actions" style="justify-content:center"><button onclick="sendMembership()">WhatsApp ద్వారా సభ్యత్వ అభ్యర్థన పంపండి</button><button onclick="window.print()">Print / Save ID</button></div>
+</div>
+</section>
+
+<section id="support">
+<h2 data-te="సభ్యుల సహాయ అభ్యర్థన" data-en="Member Help & Support Request">సభ్యుల సహాయ అభ్యర్థన</h2>
+<p class="small" data-te="ఈ సేవలు సభ్యత్వం ఉన్నవారికి మాత్రమే. అత్యవసర పరిస్థితుల్లో సంబంధిత అధికారులను కూడా సంప్రదించండి."
+data-en="These services are for registered members only. In emergencies, also contact the appropriate authorities.">ఈ సేవలు సభ్యత్వం ఉన్నవారికి మాత్రమే. అత్యవసర పరిస్థితుల్లో సంబంధిత అధికారులను కూడా సంప్రదించండి.</p>
+<form id="helpForm">
+<label data-te="సమస్య రకం" data-en="Type of issue">సమస్య రకం</label>
+<select id="issue" required>
+<option value="">ఎంచుకోండి / Select</option>
+<option>పెండింగ్ కిరాయి వసూలు సహాయం / Pending freight payment</option>
+<option>ప్రమాదం – క్లియరెన్స్ సహాయం / Accident clearance support</option>
+<option>ఓనర్ కమ్ డ్రైవర్ ప్రమాద సహాయం / Owner-driver accident support</option>
+<option>RTO / పోలీస్ ఇబ్బంది / RTO or Police issue</option>
+<option>ఇతర సమస్య / Other issue</option>
+</select>
+<div class="grid">
+<div><label>Member ID</label><input id="memberIdHelp" placeholder="NLOA/2027/123456"></div>
+<div><label data-te="మీ పేరు" data-en="Your name">మీ పేరు</label><input id="helpName" required></div>
+<div><label data-te="మొబైల్ నంబర్" data-en="Mobile number">మొబైల్ నంబర్</label><input id="helpPhone" required type="tel"></div>
+<div><label data-te="వాహన నంబర్" data-en="Vehicle number">వాహన నంబర్</label><input id="helpVehicle"></div>
+</div>
+<label data-te="సమస్య వివరాలు" data-en="Describe the issue">సమస్య వివరాలు</label><textarea id="details" required></textarea>
+<div class="actions"><button type="submit">WhatsApp Help Request</button></div>
+</form>
+</section>
+
+<section id="vehicle">
+<h2 data-te="వాహన సంబంధిత సేవలు" data-en="Vehicle Related Services">వాహన సంబంధిత సేవలు</h2>
+<ul>
+<li>Online Challan Clearance / ఆన్‌లైన్ చలాన్ క్లియరెన్స్</li>
+<li>Vehicle Fitness / వాహన ఫిట్‌నెస్</li>
+<li>VLTD & HSRP Number Plate / నంబర్ ప్లేట్</li>
+<li>Driver Authorization / డ్రైవర్ అథరైజేషన్</li>
+</ul>
+<p data-te="సేవ కోసం WhatsApp ద్వారా అభ్యర్థన పంపండి." data-en="Send a WhatsApp request for vehicle-related services.">సేవ కోసం WhatsApp ద్వారా అభ్యర్థన పంపండి.</p>
+<a class="btn" href="https://wa.me/919550798807?text=NLOA%20Vehicle%20Related%20Service%20Request" target="_blank" rel="noopener">Request Vehicle Service</a>
+</section>
+
+<section>
+<h2 data-te="NLOA నియమాలు & నిబంధనలు" data-en="NLOA Rules & Regulations">NLOA నియమాలు & నిబంధనలు</h2>
+<ol class="rules">
+<li>పోలీస్ మరియు రవాణా అధికారులతో గౌరవంగా సహకరించాలి. / Cooperate respectfully with police and transport officials.</li>
+<li>ఓవర్‌లోడింగ్ చేయకూడదు. / No overloading.</li>
+<li>వాహన పత్రాలను చెల్లుబాటులో, అప్‌డేట్‌లో ఉంచాలి. / Keep vehicle documents valid and updated.</li>
+<li>డ్రైవర్లకు సరైన అధికారిక అనుమతులు ఉండాలి. / Drivers must have valid authorization.</li>
+<li>సీట్ బెల్ట్ ధరించాలి; భద్రతా నియమాలు పాటించాలి. / Follow safety measures and wear seat belts.</li>
+<li>మద్యం సేవించి వాహనం నడపకూడదు. / No drunk driving.</li>
+<li>సభ్యులు పరస్పరం సహకరించాలి. / Members must support one another.</li>
+<li>ప్రమాద సమయంలో బాధిత సభ్యునికి, కుటుంబానికి సహాయం చేయాలి. / Support members and families during accidents.</li>
+<li>అందరూ అసోసియేషన్ నియమాలను తప్పనిసరిగా పాటించాలి. / All members must comply with association rules.</li>
+</ol>
+<p class="gold"><b>ముఖ్య గమనిక:</b> ఓవర్‌లోడ్, ఓవర్ డైమెన్షన్స్ లేదా డ్రంక్ అండ్ డ్రైవ్ వంటి చట్టవిరుద్ధ చర్యలకు అసోసియేషన్ సహాయం అందించదు.</p>
+</section>
+
+<section>
+<h2>Contact / సంప్రదించండి</h2>
+<p><b>Founder: Yaqoob Ahmed</b></p>
+<p>9550798807 | 9490985807</p>
+<p><b>General Secretary: Meena Ravi Kumar</b></p>
+<p>9533456889 | 9533921366</p>
+<p><b>Treasurer: G. Suri Babu</b></p>
+<p>7995861099 | 9966656536</p>
+<p class="small">Head Office: Plot No-61, Shop No-1, Opp. Sai Hotel, 2nd Road, 2nd Cross, Autonagar, Vijayawada – 520007, Andhra Pradesh.</p>
+</section>
+</main>
+<footer>© 2027 The National Lorry Owners Association (NLOA)<br>Helping Community | Unite for Your Rights</footer>
+<script>
+const ADMIN_WHATSAPP="919550798807";
+let currentMember=null;
+function setLang(lang){
+ document.querySelectorAll("[data-te]").forEach(el=>el.textContent=el.dataset[lang]);
+ document.documentElement.lang=lang;
+}
+function wa(message){window.open("https://wa.me/"+ADMIN_WHATSAPP+"?text="+encodeURIComponent(message),"_blank");}
+document.getElementById("memberForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const n=Math.floor(100000+Math.random()*900000);
+ currentMember={
+ id:"NLOA/2027/"+n,
+ role:document.getElementById("role").value,
+ name:document.getElementById("name").value.trim(),
+ phone:document.getElementById("phone").value.trim(),
+ vehicle:document.getElementById("vehicleNo").value.trim(),
+ count:document.getElementById("vehicleCount").value,
+ city:document.getElementById("city").value.trim(),
+ district:document.getElementById("district").value.trim(),
+ state:document.getElementById("state").value.trim()
+ };
+ document.getElementById("cardId").textContent=currentMember.id;
+ document.getElementById("cardName").textContent=currentMember.name;
+ document.getElementById("cardRole").textContent=currentMember.role;
+ document.getElementById("cardVehicle").textContent="Vehicle: "+(currentMember.vehicle||"Not provided")+" | Count: "+currentMember.count;
+ document.getElementById("cardPlace").textContent=currentMember.city+", "+currentMember.district+", "+currentMember.state;
+ document.getElementById("idArea").classList.remove("hidden");
+ document.getElementById("memberIdHelp").value=currentMember.id;
+ document.getElementById("helpName").value=currentMember.name;
+ document.getElementById("helpPhone").value=currentMember.phone;
+ document.getElementById("helpVehicle").value=currentMember.vehicle;
+ document.getElementById("idArea").scrollIntoView({behavior:"smooth"});
+});
+function sendMembership(){
+ if(!currentMember)return;
+ const m=currentMember;
+ wa("NLOA MEMBERSHIP APPLICATION\nID (provisional): "+m.id+"\nName: "+m.name+"\nRole: "+m.role+"\nMobile: "+m.phone+"\nVehicle: "+m.vehicle+"\nVehicle count: "+m.count+"\nCity: "+m.city+"\nDistrict: "+m.district+"\nState: "+m.state+"\nPlease review and approve my membership and ID card. Applicant understands ID is valid only after admin approval.");
+}
+document.getElementById("helpForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const msg="NLOA MEMBER HELP REQUEST\nIssue: "+issue.value+"\nMember ID: "+memberIdHelp.value+"\nName: "+helpName.value+"\nMobile: "+helpPhone.value+"\nVehicle: "+helpVehicle.value+"\nDetails: "+details.value+"\nPlease guide/support me.";
+ wa(msg);
+});
+</script>
+</body>
+</html>
